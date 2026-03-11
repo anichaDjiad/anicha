@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Stivenley Anicha HIJIADIARIVELO</title>
+    <link rel="icon" href="logo.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="page.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">ANICHA</div>
+        <ul class="nav-links">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#apropos">À propos</a></li>
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <h1 class="animate-up">Bonjour, je suis <br><span>Stivenley Anicha</span></h1>
+            <p class="title-sub animate-up" style="animation-delay: 0.2s;">
+                Étudiante en Développement d'Applications (DA2I). Je combine logique algorithmique et sensibilité créative pour concevoir des expériences numériques élégantes, intuitives et performantes.
+            </p>
+            <div class="hero-buttons animate-up" style="animation-delay: 0.4s;">
+                <a href="#projets" class="btn primary">Découvrir mes projets</a>
+                <a href="#contact" class="btn secondary">Collaborons ensemble</a>
+            </div>
+        </div>
+        <div class="hero-img animate-up">
+            <div class="img-container">
+                <img src="image.png" alt="Portrait de Stivenley Anicha"> 
+            </div>
+        </div>
+        <div class="waves-container">
+            <svg class="waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+            viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+                <defs>
+                    <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+                </defs>
+                <g class="parallax">
+                    <use xlink:href="#gentle-wave" x="48" y="0" fill="rgba(252, 228, 236, 0.7)" />
+                    <use xlink:href="#gentle-wave" x="48" y="3" fill="rgba(252, 228, 236, 0.5)" />
+                    <use xlink:href="#gentle-wave" x="48" y="5" fill="rgba(252, 228, 236, 0.3)" />
+                    <use xlink:href="#gentle-wave" x="48" y="7" fill="#fce4ec" />
+                </g>
+            </svg>
+        </div>
+    </section>
+
+    <section id="apropos" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title reveal">À propos de moi</h2>
+            <p class="reveal" style="text-align: center; color: var(--text-light); max-width: 800px; margin: 0 auto 40px; font-size: 1.1rem;">
+                Etudiante en première année en développement d'application internet-intranet dans l'école de management et d'innovation
+                     téchnologique(EMIT) Fianarantsoa, développant des compétences solides en programmation et en conception d'application 
+                     mais particulièrement, je m'intéresse au dévéloppement de logiciel et aux système éléctronique avec Arduino.
+                     Sérieuse , organisée et motivéé ,je m'investis pleinement dans les projets académiques afin de renforcer mes 
+                     compétences techniques et analytiques dans l'objectif d'acquérir une éxperience professionnelle enrichissante dans le
+                     domaine du développement informatique .
+            </p>
+            <div class="about-grid">
+                
+                <div class="card reveal" style="animation-delay: 0.1s;">
+                    <h3><span class="icon">👤</span> Profil Personnel</h3>
+                    <div class="grid-info">
+                        <p><strong>Nom complet :</strong> HIJIADIARIVELO Stivenley Anicha</p>
+                        <p><strong>Date de naissance :</strong> 08 Août 2008</p>
+                        <p><strong>Lieu :</strong> Moramanga, Madagascar</p>
+                        <p><strong>Objectif :</strong> Devenir développeuse Full-Stack / intégratrice web</p>
+                    </div>
+                </div>
+
+                <div class="card reveal" style="animation-delay: 0.2s;">
+                    <h3><span class="icon">🎓</span> Parcours Académique</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="year">2025 - 2026 (En cours)</span>
+                            <p><strong>Licence 1 (DA2I)</strong><br>Développement d'Applications et Internet/Intranet<br><em>EMIT Fianarantsoa</em></p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="year">2025</span>
+                            <p><strong>Baccalauréat d'Enseignement Général</strong><br>Mention Bien</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="year">2022</span>
+                            <p><strong>Brevet d'Études du Premier Cycle (BEPC)</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card reveal" style="animation-delay: 0.3s;">
+                    <h3><span class="icon">✨</span> Centres d'intérêt</h3>
+                    <ul class="hobbies-list" style="list-style: none;">
+                        <li style="margin-bottom: 10px;">🎵 <strong>Musique :</strong> Source constante de créativité et de concentration.</li>
+                        <li style="margin-bottom: 10px;">✈️ <strong>Voyage :</strong> Découverte de nouvelles cultures et ouverture d'esprit.</li>
+                        <li style="margin-bottom: 10px;">🏀 <strong>Basket-ball :</strong> Esprit d'équipe, discipline et dépassement de soi.</li>
+                        <li style="margin-bottom: 10px;">💻 <strong>Coding :</strong> Apprentissage des nouveaux langages informatiques.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="competences" class="section-padding">
+        <div class="container">
+            <h2 class="section-title reveal">Expertise Technique</h2>
+            
+            <div class="skills-wrapper">
+                <div class="card reveal">
+                    <h3><span class="icon">💻</span> Développement & Design (DA2I)</h3>
+                    <p style="margin-bottom: 20px; color: var(--text-light);">Technologies acquises et pratiquées lors de mes projets universitaires et personnels :</p>
+                    <div class="tech-skills">
+                        <span class="badge">HTML5 / CSS3</span>
+                        <span class="badge">Programation en C (debutante)</span>
+                        <span class="badge">Python</span>
+                        <span class="badge">Bases de données (SQL)</span>
+                        <span class="badge">Design UI/UX</span>
+                        <span class="badge">Git / GitHub</span>
+                        <span class="badge">Responsive Design</span>
+                    </div>
+                </div>
+
+                <div class="card reveal" style="animation-delay: 0.2s;">
+                    <h3><span class="icon">🌐</span> Compétences Linguistiques</h3>
+                    <div class="table-container" style="overflow-x: auto;">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Langue</th>
+                                    <th>Compréhension Orale</th>
+                                    <th>Compréhension Écrite</th>
+                                    <th>Expression Écrite</th>
+                                    <th>Expression Orale</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Français</strong></td>
+                                    <td>Excellente (C1)</td>
+                                    <td>Excellente (C1)</td>
+                                    <td>Avancée (B2)</td>
+                                    <td>Avancée (B2)</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Anglais</strong></td>
+                                    <td>Avancée (B2)</td>
+                                    <td>Avancée (B2)</td>
+                                    <td>Intermédiaire (B1)</td>
+                                    <td>Intermédiaire (B1)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="lang-extra" style="margin-top: 15px;"><strong>Malagasy :</strong> Langue maternelle (Courant à l'écrit comme à l'oral)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projets" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title reveal">Réalisations Récentes</h2>
+            <div class="projects-grid">
+                <div class="project-card reveal" style="animation-delay: 0.1s;">
+                    <div class="project-img"> <img src="https://media-image.kartable.fr/uploads/finalImages/final_55141724afcb30.08772839.jpg?format=webp" alt="Aperçu du site web vitrine"></div>
+                    <div class="project-info">
+                        <h3>Circuit électroniques avec diodes</h3>
+                        <p>Analyse des états passant et bloqué d'une diodes dans des differentes circuits. Compétence utilisées, Electroniques de base, Analyse de circuits</p>
+                        <a href="#" class="btn-text">Détails du projet &rarr;</a>
+                    </div>
+                </div>
+                <div class="project-card reveal" style="animation-delay: 0.2s;">
+                    <div class="project-img"><img src="https://www.robotique.site/wp-content/uploads/2025/04/arduino-prote-telecommande.jpg" alt="Interface de l'application de gestion"></div>
+                    <div class="project-info">
+                        <h3>Système d'ouverture automatique de porte</h3>
+                        <p>c'est un système permettant de detecter une personne avec Arduino et capteur ultrason à distance sans contact, à savoir,une système capable d'ouvrir automatiquement la porte lors d'une detection approximative d'une personne.</p>
+                        <a href="#" class="btn-text">Détails du projet &rarr;</a>
+                    </div>
+                </div>
+                <div class="project-card reveal" style="animation-delay: 0.3s;">
+                    <div class="project-img"> <img src="ee.jpeg" alt="Maquette d'application mobile"></div>
+                    <div class="project-info">
+                        <h3>Prototypage UI/UX : Portfolio</h3>
+                        <p>Création de wireframes et de maquettes haute fidélité pour Un pages personnel accessible via internet qui sert à présenter du travail, compétences et des réalisations.</p>
+                        <a href="#" class="btn-text">Détails du projet &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <h2 class="section-title reveal">Discutons de votre projet</h2>
+            <p class="reveal" style="text-align: center; color: var(--text-light); margin-bottom: 40px;">
+                Je suis actuellement à la recherche de nouvelles opportunités de stage et de collaboration. N'hésitez pas à m'envoyer un message !
+            </p>
+            <div class="contact-wrapper">
+                <div class="contact-info card reveal">
+                    <h3>Mes coordonnées</h3>
+                    <p><span class="icon">📞</span> +261 38 13 729 76</p>
+                    <p><span class="icon">📧</span> anicha080808@gmail.com</p>
+                    <p><span class="icon">📍</span> Lot IG 093/3204 Igaga, Fianarantsoa<br>Madagascar</p>
+                </div>
+                <form class="contact-form card reveal" style="animation-delay: 0.2s;" onsubmit="event.preventDefault(); alert('Merci pour votre message ! En version réelle, cela sera lié à un service d\'envoi d\'e-mails.');">
+                    <input type="text" placeholder="Votre nom complet" required>
+                    <input type="email" placeholder="Votre adresse e-mail professionnelle" required>
+                    <textarea rows="5" placeholder="Comment puis-je vous aider ? (Détaillez votre projet ou votre offre)" required></textarea>
+                    <button type="submit" class="btn primary">Envoyer le message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer style="margin-top: 50px;">
+        <p>© 2026 Stivenley Anicha HIJIADIARIVELO. Tous droits réservés.</p>
+    </footer>
+
+    <script>
+        /* --- Animation des pétales au clic --- */
+        document.addEventListener('click', function(e) {
+            if(e.target.tagName.toLowerCase() === 'a' || e.target.tagName.toLowerCase() === 'button') return;
+
+            const colors = ['#f48fb1', '#fce4ec', '#ff4081', '#f8bbd0']; 
+            const numPetals = 12; 
+
+            for (let i = 0; i < numPetals; i++) {
+                const petal = document.createElement('div');
+                petal.className = 'petal';
+                petal.style.left = e.pageX + 'px';
+                petal.style.top = e.pageY + 'px';
+                petal.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                
+                document.body.appendChild(petal);
+
+                const angle = Math.random() * Math.PI * 2;
+                const velocity = 50 + Math.random() * 100; 
+                const tx = Math.cos(angle) * velocity;
+                const ty = Math.sin(angle) * velocity;
+                const rot = Math.random() * 360;
+
+                setTimeout(() => {
+                    petal.style.transform = `translate(${tx}px, ${ty}px) rotate(${rot}deg) scale(${Math.random() + 0.5})`;
+                    petal.style.opacity = '0';
+                }, 10);
+
+                setTimeout(() => {
+                    petal.remove();
+                }, 800);
+            }
+        });
+
+        /* --- Animation d'apparition au défilement (Scroll Reveal) --- */
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const observer = new IntersectionObserver(function(entries, observer) {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+                entry.target.classList.add('active');
+                observer.unobserve(entry.target);
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
